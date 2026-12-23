@@ -1,6 +1,6 @@
 # Kế hoạch bộ tài liệu SCS-C03
 
-Giai đoạn 1 chỉ làm tài liệu học. Câu hỏi, đề thi thử và trainer làm ở giai đoạn 2, theo kế hoạch riêng.
+**Giai đoạn 1 đã xong ngày 2026-12-23.** Giai đoạn 1 chỉ làm tài liệu học. Câu hỏi, đề thi thử và trainer làm ở giai đoạn 2, theo kế hoạch riêng.
 
 1. **Khung:** exam guide, 70 skill, STYLE, audit, bảng dùng lại từ SAP (dưới đây).
 2. **File mẫu:** Task 4.2, chủ repo duyệt văn phong và độ sâu trước khi làm hàng loạt.

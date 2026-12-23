@@ -53,7 +53,7 @@ Lỗi đã gặp khi soát, cần tự kiểm trước khi nộp:
 
 ## 5. Định dạng
 - Policy đặt trong ```json và phải là **JSON hợp lệ** (audit parse từng khối). Không dùng chú thích hay "…" trong JSON; giải thích ở ngoài.
-- Account ID mẫu: `111122223333`, `444455556666`; tổ chức `o-exampleorgid`. Không dùng ID, khoá, tên miền thật.
+- Account ID mẫu: `111122223333`, `444455556666`, cần tài khoản thứ ba thì `123456789012`; tổ chức `o-exampleorgid`. Không dùng ID, khoá, tên miền thật.
 - CLI đặt trong ```bash; query Athena ```sql; CloudWatch Logs Insights ```text.
 - Mermaid trong ```mermaid; nhãn có ký tự đặc biệt thì đặt trong nháy kép.
 - Link chéo tương đối tới file có tên trong structure.json. File đích chưa có thì link tới file, không kèm anchor. Không lặp chi tiết đã thuộc task khác.
