@@ -28,7 +28,8 @@ Người đọc đã học xong SAP-C03. Đề SCS hỏi sâu ở mức **cấu 
 ## 🔗 Tham khảo                  link docs đã mở; nguồn CC BY / MIT ghi ở đây
 ```
 - **Chưa viết câu hỏi tự luyện** (làm ở giai đoạn sau).
-- Độ dài tham khảo 500–900 dòng; task ít skill thì ngắn hơn. Không kéo dài cho đủ dòng.
+- Độ dài tham khảo: task nặng (từ 5 skill) 700–1.100 dòng, task ít skill 400–800. Không kéo dài cho đủ dòng.
+- **File mẫu đã được duyệt:** [D4-iam/4.2-phan-quyen.md](D4-iam/4.2-phan-quyen.md). Theo đúng văn phong, độ sâu và cách trình bày của file này.
 
 ## 3. Nguồn (BẮT BUỘC)
 - **Nguồn sự thật:** docs.aws.amazon.com, aws.amazon.com. Mọi con số, giới hạn, tính năng ra mắt từ 2024 trở đi phải mở docs kiểm trước khi viết, và để link ngay tại chỗ hoặc ở mục Tham khảo.
@@ -43,6 +44,12 @@ Người đọc đã học xong SAP-C03. Đề SCS hỏi sâu ở mức **cấu 
 - SCS-C03: 65 câu (50 tính điểm, 15 không), 170 phút, đỗ 750/1000. Có multiple choice, multiple response, ordering, matching.
 - Dùng tên hiện hành: "Security Hub CSPM" (phần kiểm tra cấu hình cũ) khác với "Security Hub" mới; kiểm docs trước khi viết.
 - Phân biệt điều exam guide ghi với thực tế hiện tại (dịch vụ đổi tên, ngừng nhận khách mới). Có khác thì ghi cả hai.
+
+Lỗi đã gặp khi soát, cần tự kiểm trước khi nộp:
+- Policy phải làm đúng điều câu văn nói. Tự hỏi: key vắng mặt thì kết quả là gì, có chặn nhầm service principal, service role, service-linked role hay management account không, có đường lách nào không.
+- Lệnh trong CI phải tự dừng khi kết quả xấu; nhiều API trả HTTP 200 kèm FAIL.
+- Tính năng có tính phí thì nói rõ phần nào tính, phần nào miễn phí.
+- Câu tuyệt đối ("mọi", "luôn", "không bao giờ") chỉ viết khi docs nói vậy.
 
 ## 5. Định dạng
 - Policy đặt trong ```json và phải là **JSON hợp lệ** (audit parse từng khối). Không dùng chú thích hay "…" trong JSON; giải thích ở ngoài.
