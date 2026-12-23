@@ -1,0 +1,511 @@
+{
+  "exam": "SCS-C03",
+  "source": "https://docs.aws.amazon.com/aws-certification/latest/security-specialty-03/",
+  "retrieved": "2026-12-23",
+  "domains": [
+    {
+      "id": 1,
+      "name": "Detection",
+      "weight": 16,
+      "tasks": [
+        {
+          "id": "1.1",
+          "title": "Design and implement monitoring and alerting solutions for an AWS account or organization",
+          "skills": [
+            {
+              "id": "1.1.1",
+              "text": "Analyze workloads to determine monitoring requirements.",
+              "newInC03": false
+            },
+            {
+              "id": "1.1.2",
+              "text": "Design and implement workload monitoring strategies (for example, by configuring resource health checks).",
+              "newInC03": false
+            },
+            {
+              "id": "1.1.3",
+              "text": "Aggregate security and monitoring events.",
+              "newInC03": false
+            },
+            {
+              "id": "1.1.4",
+              "text": "Create metrics, alerts, and dashboards to detect anomalous data and events (for example, Amazon GuardDuty, Amazon Security Lake, AWS Security Hub, Amazon Macie).",
+              "newInC03": false
+            },
+            {
+              "id": "1.1.5",
+              "text": "Create and manage automations to perform regular assessments and investigations (for example, by deploying AWS Config conformance packs, Security Hub, AWS Systems Manager State Manager).",
+              "newInC03": false
+            }
+          ],
+          "file": "D1-detection/1.1-giam-sat-canh-bao.md"
+        },
+        {
+          "id": "1.2",
+          "title": "Design and implement logging solutions",
+          "skills": [
+            {
+              "id": "1.2.1",
+              "text": "Identify sources for log ingestion and storage based on requirements.",
+              "newInC03": false
+            },
+            {
+              "id": "1.2.2",
+              "text": "Configure logging for AWS services and applications (for example, by configuring an AWS CloudTrail trail for an organization, by creating a dedicated Amazon CloudWatch logging account, by configuring the Amazon CloudWatch Logs agent).",
+              "newInC03": false
+            },
+            {
+              "id": "1.2.3",
+              "text": "Implement log storage and log data lakes (for example, Security Lake) and integrate with third-party security tools.",
+              "newInC03": false
+            },
+            {
+              "id": "1.2.4",
+              "text": "Use AWS services to analyze logs (for example, CloudWatch Logs Insights, Amazon Athena, Security Hub findings).",
+              "newInC03": false
+            },
+            {
+              "id": "1.2.5",
+              "text": "Use AWS services to normalize, parse, and correlate logs (for example, Amazon OpenSearch Service, AWS Lambda, Amazon Managed Grafana).",
+              "newInC03": false
+            },
+            {
+              "id": "1.2.6",
+              "text": "Determine and configure appropriate log sources based on network design, threats, and attacks (for example, VPC Flow Logs, transit gateway flow logs, Amazon Route 53 Resolver logs).",
+              "newInC03": false
+            }
+          ],
+          "file": "D1-detection/1.2-logging.md"
+        },
+        {
+          "id": "1.3",
+          "title": "Troubleshoot security monitoring, logging, and alerting solutions",
+          "skills": [
+            {
+              "id": "1.3.1",
+              "text": "Analyze the functionality, permissions, and configuration of resources (for example, Lambda function logging, Amazon API Gateway logging, health checks, Amazon CloudFront logging).",
+              "newInC03": false
+            },
+            {
+              "id": "1.3.2",
+              "text": "Remediate misconfiguration of resources (for example, by troubleshooting CloudWatch Agent configurations, troubleshooting missing logs).",
+              "newInC03": false
+            }
+          ],
+          "file": "D1-detection/1.3-xu-ly-loi-giam-sat.md"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Incident Response",
+      "weight": 14,
+      "tasks": [
+        {
+          "id": "2.1",
+          "title": "Design and test an incident response plan",
+          "skills": [
+            {
+              "id": "2.1.1",
+              "text": "Design and implement response plans and runbooks to respond to security incidents (for example, Systems Manager OpsCenter, Amazon SageMaker AI notebooks).",
+              "newInC03": false
+            },
+            {
+              "id": "2.1.2",
+              "text": "Use AWS service features and capabilities to configure services to be prepared for incidents (for example, by provisioning access, deploying security tools, minimizing the blast radius, configuring AWS Shield Advanced protections).",
+              "newInC03": false
+            },
+            {
+              "id": "2.1.3",
+              "text": "Recommend procedures to test and validate the effectiveness of an incident response plan (for example, AWS Fault Injection Service, AWS Resilience Hub).",
+              "newInC03": false
+            },
+            {
+              "id": "2.1.4",
+              "text": "Use AWS services to automatically remediate incidents (for example, Systems Manager, Automated Forensics Orchestrator for Amazon EC2, AWS Step Functions, Amazon Application Recovery Controller, Lambda functions).",
+              "newInC03": false
+            }
+          ],
+          "file": "D2-incident-response/2.1-ke-hoach-ung-cuu.md"
+        },
+        {
+          "id": "2.2",
+          "title": "Respond to security events",
+          "skills": [
+            {
+              "id": "2.2.1",
+              "text": "Capture and store relevant system and application logs as forensic artifacts.",
+              "newInC03": false
+            },
+            {
+              "id": "2.2.2",
+              "text": "Search and correlate logs for security events across applications and AWS services.",
+              "newInC03": false
+            },
+            {
+              "id": "2.2.3",
+              "text": "Validate findings from AWS security services to assess the scope and impact of an event.",
+              "newInC03": true
+            },
+            {
+              "id": "2.2.4",
+              "text": "Respond to affected resources by containing and eradicating threats, and recover resources (for example, by implementing network containment controls, restoring backups).",
+              "newInC03": false
+            },
+            {
+              "id": "2.2.5",
+              "text": "Describe methods to conduct root cause analysis (for example, Amazon Detective).",
+              "newInC03": false
+            }
+          ],
+          "file": "D2-incident-response/2.2-phan-ung-su-co.md"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Infrastructure Security",
+      "weight": 18,
+      "tasks": [
+        {
+          "id": "3.1",
+          "title": "Design, implement, and troubleshoot security controls for network edge services",
+          "skills": [
+            {
+              "id": "3.1.1",
+              "text": "Define and select edge security strategies based on anticipated threats and attacks.",
+              "newInC03": false
+            },
+            {
+              "id": "3.1.2",
+              "text": "Implement appropriate network edge protection (for example, CloudFront headers, AWS WAF, AWS IoT policies, protecting against OWASP Top 10 threats, Amazon S3 cross-origin resource sharing [CORS], Shield Advanced).",
+              "newInC03": false
+            },
+            {
+              "id": "3.1.3",
+              "text": "Design and implement AWS edge controls and rules based on requirements (for example, geography, geolocation, rate limiting, client fingerprinting).",
+              "newInC03": false
+            },
+            {
+              "id": "3.1.4",
+              "text": "Configure integrations with AWS edge services and third-party services (for example, by ingesting data in Open Cybersecurity Schema Framework [OCSF] format, by using third-party WAF rules).",
+              "newInC03": true
+            }
+          ],
+          "file": "D3-infrastructure-security/3.1-bao-mat-edge.md"
+        },
+        {
+          "id": "3.2",
+          "title": "Design, implement, and troubleshoot security controls for compute workloads",
+          "skills": [
+            {
+              "id": "3.2.1",
+              "text": "Design and implement hardened Amazon EC2 AMIs and container images to secure compute workloads and embed security controls (for example, Systems Manager, EC2 Image Builder).",
+              "newInC03": false
+            },
+            {
+              "id": "3.2.2",
+              "text": "Apply instance profiles, service roles, and execution roles appropriately to authorize compute workloads.",
+              "newInC03": false
+            },
+            {
+              "id": "3.2.3",
+              "text": "Scan compute resources for known vulnerabilities (for example, scan container images and Lambda functions by using Amazon Inspector, monitor compute runtimes by using GuardDuty).",
+              "newInC03": false
+            },
+            {
+              "id": "3.2.4",
+              "text": "Deploy patches across compute resources to maintain secure and compliant environments by automating update processes and by integrating continuous validation (for example, Systems Manager Patch Manager, Amazon Inspector).",
+              "newInC03": false
+            },
+            {
+              "id": "3.2.5",
+              "text": "Configure secure administrative access to compute resources (for example, Systems Manager Session Manager, EC2 Instance Connect).",
+              "newInC03": false
+            },
+            {
+              "id": "3.2.6",
+              "text": "Configure security tools to discover and remediate vulnerabilities within a pipeline (for example, Amazon Q Developer, Amazon CodeGuru Security).",
+              "newInC03": false
+            },
+            {
+              "id": "3.2.7",
+              "text": "Implement protections and guardrails for generative AI applications (for example, by applying GenAI OWASP Top 10 for LLM Applications protections).",
+              "newInC03": true
+            }
+          ],
+          "file": "D3-infrastructure-security/3.2-bao-mat-compute-genai.md"
+        },
+        {
+          "id": "3.3",
+          "title": "Design and troubleshoot network security controls",
+          "skills": [
+            {
+              "id": "3.3.1",
+              "text": "Design and troubleshoot appropriate network controls to permit or prevent network traffic as required (for example, security groups, network ACLs, AWS Network Firewall).",
+              "newInC03": false
+            },
+            {
+              "id": "3.3.2",
+              "text": "Design secure connectivity between hybrid and multi-cloud networks (for example, AWS Site-to-Site VPN, AWS Direct Connect, MAC Security [MACsec]).",
+              "newInC03": false
+            },
+            {
+              "id": "3.3.3",
+              "text": "Determine and configure security workload requirements for communication between hybrid environments and AWS (for example, by using AWS Verified Access).",
+              "newInC03": false
+            },
+            {
+              "id": "3.3.4",
+              "text": "Design network segmentation based on security requirements (for example, north/south and east/west traffic protections, isolated subnets).",
+              "newInC03": false
+            },
+            {
+              "id": "3.3.5",
+              "text": "Identify unnecessary network access (for example, AWS Verified Access, Network Access Analyzer, Amazon Inspector network reachability findings).",
+              "newInC03": false
+            }
+          ],
+          "file": "D3-infrastructure-security/3.3-bao-mat-mang.md"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Identity and Access Management",
+      "weight": 20,
+      "tasks": [
+        {
+          "id": "4.1",
+          "title": "Design, implement, and troubleshoot authentication strategies",
+          "skills": [
+            {
+              "id": "4.1.1",
+              "text": "Design and establish identity solutions for human, application, and system authentication (for example, AWS IAM Identity Center, Amazon Cognito, multi-factor authentication [MFA], identity provider [IdP] integration).",
+              "newInC03": false
+            },
+            {
+              "id": "4.1.2",
+              "text": "Configure mechanisms to issue temporary credentials (for example, AWS STS, Amazon S3 presigned URLs).",
+              "newInC03": false
+            },
+            {
+              "id": "4.1.3",
+              "text": "Troubleshooting authentication issues (for example, CloudTrail, Amazon Cognito, IAM Identity Center permission sets, AWS Directory Service).",
+              "newInC03": false
+            }
+          ],
+          "file": "D4-iam/4.1-xac-thuc.md"
+        },
+        {
+          "id": "4.2",
+          "title": "Design, implement, and troubleshoot authorization strategies",
+          "skills": [
+            {
+              "id": "4.2.1",
+              "text": "Design and evaluate authorization controls for human, application, and system access (for example, Amazon Verified Permissions, IAM paths, IAM Roles Anywhere, resource policies for cross-account access, IAM role trust policies).",
+              "newInC03": false
+            },
+            {
+              "id": "4.2.2",
+              "text": "Design attribute-based access control (ABAC) and role-based access control (RBAC) strategies (for example, by configuring resource access based on tags or attributes).",
+              "newInC03": false
+            },
+            {
+              "id": "4.2.3",
+              "text": "Design, interpret, and implement IAM policies by following the principle of least privilege (for example, permission boundaries, session policies).",
+              "newInC03": false
+            },
+            {
+              "id": "4.2.4",
+              "text": "Analyze authorization failures to determine causes or effects (for example, IAM Policy Simulator, IAM Access Analyzer).",
+              "newInC03": false
+            },
+            {
+              "id": "4.2.5",
+              "text": "Investigate and correct unintended permissions, authorizations, or privileges granted to a resource, service, or entity (for example, IAM Access Analyzer).",
+              "newInC03": false
+            }
+          ],
+          "file": "D4-iam/4.2-phan-quyen.md"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Data Protection",
+      "weight": 18,
+      "tasks": [
+        {
+          "id": "5.1",
+          "title": "Design and implement controls for data in transit",
+          "skills": [
+            {
+              "id": "5.1.1",
+              "text": "Design and configure mechanisms to require encryption when connecting to connect to resources (for example, by configuring Elastic Load Balancing [ELB] security policies, by enforcing TLS configurations).",
+              "newInC03": false
+            },
+            {
+              "id": "5.1.2",
+              "text": "Design and configure mechanisms for secure and private access to resources (for example, AWS PrivateLink, VPC endpoints, AWS Client VPN, AWS Verified Access).",
+              "newInC03": false
+            },
+            {
+              "id": "5.1.3",
+              "text": "Design and configure inter-resource encryption in transit (for example, inter-node encryption configurations for Amazon EMR, Amazon EKS, SageMaker AI, Nitro encryption).",
+              "newInC03": true
+            }
+          ],
+          "file": "D5-data-protection/5.1-ma-hoa-duong-truyen.md"
+        },
+        {
+          "id": "5.2",
+          "title": "Design and implement controls for data at rest",
+          "skills": [
+            {
+              "id": "5.2.1",
+              "text": "Design, implement, and configure data encryption at rest based on specific requirements (for example, by selecting the appropriate encryption key service such as AWS CloudHSM or AWS KMS or by selecting the appropriate encryption type such as client-side encryption or server-side encryption).",
+              "newInC03": false
+            },
+            {
+              "id": "5.2.2",
+              "text": "Design and configure mechanisms to protect data integrity (for example, S3 Object Lock, S3 Glacier Vault Lock, versioning, digital code signing, file validation).",
+              "newInC03": false
+            },
+            {
+              "id": "5.2.3",
+              "text": "Design automatic lifecycle management and retention solutions for data (for example, S3 Lifecycle policies, S3 Object Lock, Amazon EFS Lifecycle policies, Amazon FSx for Lustre backup policies).",
+              "newInC03": false
+            },
+            {
+              "id": "5.2.4",
+              "text": "Design and configure secure data replication and backup solutions (for example, Amazon Data Lifecycle Manager, AWS Backup, ransomware protection, AWS DataSync).",
+              "newInC03": false
+            }
+          ],
+          "file": "D5-data-protection/5.2-ma-hoa-luu-tru-backup.md"
+        },
+        {
+          "id": "5.3",
+          "title": "Design and implement controls to protect confidential data, credentials, secrets, and cryptographic key materials",
+          "skills": [
+            {
+              "id": "5.3.1",
+              "text": "Design management and rotation of credentials and secrets (for example, AWS Secrets Manager).",
+              "newInC03": false
+            },
+            {
+              "id": "5.3.2",
+              "text": "Manage and use imported key material (for example, by managing and rotating imported key material, by managing and configuring external key stores).",
+              "newInC03": false
+            },
+            {
+              "id": "5.3.3",
+              "text": "Describe the differences between imported key material and AWS generated key material.",
+              "newInC03": true
+            },
+            {
+              "id": "5.3.4",
+              "text": "Mask sensitive data (for example, CloudWatch Logs data protection policies, Amazon SNS message data protection).",
+              "newInC03": true
+            },
+            {
+              "id": "5.3.5",
+              "text": "Create and manage encryption keys and certificates across a single AWS Region or multiple Regions (for example, AWS KMS customer managed AWS KMS keys, AWS Private Certificate Authority).",
+              "newInC03": true
+            }
+          ],
+          "file": "D5-data-protection/5.3-secrets-khoa-chung-chi.md"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Security Foundations and Governance",
+      "weight": 14,
+      "tasks": [
+        {
+          "id": "6.1",
+          "title": "Develop a strategy to centrally deploy and manage AWS accounts",
+          "skills": [
+            {
+              "id": "6.1.1",
+              "text": "Deploy and configure organizations by using AWS Organizations.",
+              "newInC03": false
+            },
+            {
+              "id": "6.1.2",
+              "text": "Implement and manage AWS Control Tower in new and existing environments, and deploy optional and custom controls.",
+              "newInC03": false
+            },
+            {
+              "id": "6.1.3",
+              "text": "Implement organization policies to manage permissions (for example, SCPs, RCPs, AI service opt-out policies, declarative policies).",
+              "newInC03": false
+            },
+            {
+              "id": "6.1.4",
+              "text": "Centrally manage security services (for example, delegated administrator accounts).",
+              "newInC03": false
+            },
+            {
+              "id": "6.1.5",
+              "text": "Manage AWS account root user credentials (for example, by centralizing root access for member accounts, managing MFA, designing break-glass procedures).",
+              "newInC03": false
+            }
+          ],
+          "file": "D6-governance/6.1-quan-ly-da-tai-khoan.md"
+        },
+        {
+          "id": "6.2",
+          "title": "Implement a secure and consistent deployment strategy for cloud resources",
+          "skills": [
+            {
+              "id": "6.2.1",
+              "text": "Use infrastructure as code (IaC) to deploy cloud resources consistently and securely across accounts (for example, CloudFormation stack sets, third-party IaC tools, CloudFormation Guard, cfn-lint).",
+              "newInC03": false
+            },
+            {
+              "id": "6.2.2",
+              "text": "Use tags to organize AWS resources into groups for management (for example, by grouping by department, cost center, environment).",
+              "newInC03": false
+            },
+            {
+              "id": "6.2.3",
+              "text": "Deploy and enforce policies and configurations from a central source (for example, AWS Firewall Manager).",
+              "newInC03": false
+            },
+            {
+              "id": "6.2.4",
+              "text": "Securely share resources across AWS accounts (for example, AWS Service Catalog, AWS Resource Access Manager [AWS RAM]).",
+              "newInC03": false
+            }
+          ],
+          "file": "D6-governance/6.2-trien-khai-an-toan.md"
+        },
+        {
+          "id": "6.3",
+          "title": "Evaluate the compliance of AWS resources",
+          "skills": [
+            {
+              "id": "6.3.1",
+              "text": "Create or enable rules to detect and remediate noncompliant AWS resources and to send notifications (for example, by using AWS Config to aggregate alerts and remediate non-compliant resources, Security Hub).",
+              "newInC03": false
+            },
+            {
+              "id": "6.3.2",
+              "text": "Use AWS audit services to collect and organize evidence (for example, AWS Audit Manager, AWS Artifact).",
+              "newInC03": false
+            },
+            {
+              "id": "6.3.3",
+              "text": "Use AWS services to evaluate architecture for compliance with AWS security best practices (for example, AWS Well-Architected Framework tool).",
+              "newInC03": false
+            }
+          ],
+          "file": "D6-governance/6.3-danh-gia-tuan-thu.md"
+        }
+      ]
+    }
+  ]
+}

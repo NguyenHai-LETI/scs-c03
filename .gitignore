@@ -1,0 +1,8 @@
+# Repo bên thứ ba đã clone để đối chiếu (một số không có license): không đưa lên repo công khai
+raw/github/*/
+.orchestration/audit.json
+node_modules/
+.DS_Store
+.env
+*.pem
+*.key
